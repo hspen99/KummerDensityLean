@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "KummerChallenge.theorem_1_1",
+    "KummerChallenge.theorem_1_1_density_one",
+    "KummerChallenge.theorem_1_2",
+    "KummerChallenge.theorem_1_3",
+    "KummerChallenge.theorem_1_4",
+    "KummerChallenge.theorem_1_6",
+    "KummerChallenge.theorem_1_7",
+    "KummerChallenge.theorem_1_8"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

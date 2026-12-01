@@ -1,0 +1,23 @@
+name = "Kummer"
+version = "0.1.0"
+defaultTargets = ["Kummer", "Solution"]
+enableArtifactCache = true
+restoreAllArtifacts = true
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "TauCeti"
+git = "https://github.com/TauCetiProject/TauCeti"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "Kummer"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
